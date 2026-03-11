@@ -1,0 +1,159 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f6fb;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#1f3c88;
+padding:15px 40px;
+}
+
+.navbar h1{
+color:white;
+}
+
+.nav-links a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-size:16px;
+}
+
+.nav-links a:hover{
+text-decoration:underline;
+}
+
+/* Hero Section */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:60px;
+background:white;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h2{
+font-size:36px;
+color:#1f3c88;
+}
+
+.hero-text p{
+font-size:18px;
+color:#555;
+}
+
+.hero img{
+width:400px;
+border-radius:10px;
+}
+
+/* Services */
+
+.services{
+padding:50px;
+text-align:center;
+}
+
+.service-container{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:20px;
+width:250px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card h3{
+margin-top:10px;
+}
+
+
+
+.dashboard{
+text-align:center;
+padding:50px;
+}
+
+.balance-card{
+background:white;
+padding:30px;
+width:300px;
+margin:auto;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+padding:10px 20px;
+margin-top:10px;
+background:#1f3c88;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#162d66;
+}
+/* Login Page */
+
+.login-container{
+width:320px;
+margin:120px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.login-container input{
+width:100%;
+padding:10px;
+margin-top:10px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+.login-container button{
+width:100%;
+margin-top:15px;
+padding:10px;
+background:#1f3c88;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.login-container button:hover{
+background:#162d66;
+}
+
+#error{
+color:red;
+margin-top:10px;
+}

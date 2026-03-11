@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Login - OurBank</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+<h1>OurBank</h1>
+</div>
+
+<div class="login-container">
+
+<h2>Login to Your Account</h2>
+
+<input id="email" type="email" placeholder="Enter Email">
+
+<input id="password" type="password" placeholder="Enter Password">
+
+<button onclick="login()">Login</button>
+
+<p id="error"></p>
+
+</div>
+
+<script>
+
+function login(){
+
+let email = document.getElementById("email").value
+let password = document.getElementById("password").value
+
+// email format validation
+let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+if(email === "" || password === ""){
+document.getElementById("error").innerText = "All fields are required"
+return
+}
+
+if(!emailPattern.test(email)){
+document.getElementById("error").innerText = "Enter a valid email address"
+return
+}
+
+// display user details in console
+console.log("User Email:", email)
+console.log("User Password:", password)
+
+// simulate login success
+localStorage.setItem("loggedIn","true")
+
+alert("Login successful")
+
+window.location="dashboard.html"
+
+}
+
+</script>
+
+</body>
+
+</html>
